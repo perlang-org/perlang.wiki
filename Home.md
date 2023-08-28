@@ -1,4 +1,4 @@
-Welcome to the perlang wiki!
+Welcome to the Perlang wiki!
 
 For now, this will just contain a set of links for my personal use.
 
